@@ -1,0 +1,3 @@
+{
+  "extends": "@cvt-learn/config/tsconfig.base.json"
+}
